@@ -1,10 +1,8 @@
-# x3 // Tools
+# x3
 
-Personal hub & project showcase.
+Personal site & project hub.
 
-**Live site:** [notamnesia.github.io](https://notamnesia.github.io)
-
-Built with pure HTML, CSS & a tiny bit of JS.
+**Live:** [notamnesia.github.io](https://notamnesia.github.io)
 
 ---
 

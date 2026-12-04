@@ -3,144 +3,125 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>x3 // Tools</title>
-  <meta name="description" content="I create tools. Personal hub by x3 / NotAmnesia" />
+  <title>x3 — Tools & Experiments</title>
+  <meta name="description" content="I create tools. Personal projects by x3 / NotAmnesia" />
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 </head>
 <body>
-  <div class="bg-glow"></div>
-  <div class="bg-grid"></div>
+  <div class="noise"></div>
+  <div class="glow"></div>
 
-  <header class="header">
-    <div class="logo">x3</div>
-    <nav>
-      <a href="#projects">Projects</a>
+  <nav class="nav">
+    <a href="/" class="logo">x3</a>
+    <div class="nav-links">
+      <a href="#work">Work</a>
       <a href="https://github.com/NotAmnesia" target="_blank" rel="noopener">GitHub</a>
-    </nav>
-  </header>
+    </div>
+  </nav>
 
   <main>
     <section class="hero">
-      <div class="hero-content">
-        <p class="eyebrow">NotAmnesia • United Kingdom</p>
-        <h1>I create <span class="gradient-text">tools</span>.</h1>
-        <p class="subtitle">
-          Public shown tools don’t work.<br />
+      <div class="hero-text">
+        <p class="label">NotAmnesia · UK</p>
+        <h1>I create<br><span>tools</span>.</h1>
+        <p class="lead">
+          Public shown tools don’t work.<br>
           I have a project girlies 🫶
         </p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn primary">View Projects</a>
-          <a href="https://github.com/NotAmnesia" class="btn ghost" target="_blank" rel="noopener">GitHub →</a>
-        </div>
-      </div>
-
-      <div class="hero-visual">
-        <div class="orb"></div>
-        <div class="card floating">
-          <div class="card-dot"></div>
-          <span>Building in public</span>
+        <div class="actions">
+          <a href="#work" class="btn">View Projects</a>
+          <a href="https://github.com/NotAmnesia" class="btn ghost" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
     </section>
 
-    <section id="projects" class="projects">
-      <div class="section-header">
-        <h2>Projects</h2>
-        <p>Things I’ve been making</p>
+    <section id="work" class="work">
+      <div class="section-head">
+        <h2>Selected Work</h2>
+        <p>Open source experiments & tools</p>
       </div>
 
-      <div class="project-grid">
-        <!-- Future -->
-        <a href="https://github.com/NotAmnesia/Future" class="project-card" target="_blank" rel="noopener">
-          <div class="project-icon">📱</div>
-          <div class="project-info">
-            <h3>Future</h3>
-            <p>IPA app — start screen for Future</p>
-            <span class="tag">Swift</span>
+      <div class="projects">
+        <!-- Aurora UI -->
+        <a href="https://github.com/NotAmnesia/aurora-ui" class="project" target="_blank" rel="noopener">
+          <div class="project-meta">
+            <span class="num">01</span>
+            <span class="tag">CSS Library</span>
           </div>
-          <div class="arrow">→</div>
+          <h3>Aurora UI</h3>
+          <p>Pure CSS neon + glassmorphism component library. Dark-mode first, zero dependencies.</p>
+          <span class="link">View repository →</span>
+        </a>
+
+        <!-- Orbit Wheel -->
+        <a href="https://github.com/NotAmnesia/orbit-wheel" class="project" target="_blank" rel="noopener">
+          <div class="project-meta">
+            <span class="num">02</span>
+            <span class="tag">Interactive</span>
+          </div>
+          <h3>Orbit Wheel</h3>
+          <p>Premium decision wheel with smooth easing, customizable options, and clean neon design.</p>
+          <span class="link">View repository →</span>
+        </a>
+
+        <!-- Shade -->
+        <a href="https://github.com/NotAmnesia/shade" class="project" target="_blank" rel="noopener">
+          <div class="project-meta">
+            <span class="num">03</span>
+            <span class="tag">Tool</span>
+          </div>
+          <h3>Shade</h3>
+          <p>Tiny color palette generator optimized for dark interfaces. One-click HEX & CSS export.</p>
+          <span class="link">View repository →</span>
         </a>
 
         <!-- ErinzHub -->
-        <a href="https://github.com/NotAmnesia/ErinzHub" class="project-card" target="_blank" rel="noopener">
-          <div class="project-icon">🌀</div>
-          <div class="project-info">
-            <h3>ErinzHub</h3>
-            <p>Lua hub / tools collection</p>
+        <a href="https://github.com/NotAmnesia/ErinzHub" class="project" target="_blank" rel="noopener">
+          <div class="project-meta">
+            <span class="num">04</span>
             <span class="tag">Lua</span>
           </div>
-          <div class="arrow">→</div>
+          <h3>ErinzHub</h3>
+          <p>Lua tools & hub collection.</p>
+          <span class="link">View repository →</span>
         </a>
 
-        <!-- Pennywise Spin Wheel -->
-        <a href="https://github.com/NotAmnesia/Pennywise-spin-wheel" class="project-card" target="_blank" rel="noopener">
-          <div class="project-icon">🎡</div>
-          <div class="project-info">
-            <h3>Pennywise Spin Wheel</h3>
-            <p>Interactive spin the wheel experience</p>
-            <span class="tag">HTML</span>
+        <!-- Future -->
+        <a href="https://github.com/NotAmnesia/Future" class="project" target="_blank" rel="noopener">
+          <div class="project-meta">
+            <span class="num">05</span>
+            <span class="tag">Swift</span>
           </div>
-          <div class="arrow">→</div>
+          <h3>Future</h3>
+          <p>IPA app — start screen experiment.</p>
+          <span class="link">View repository →</span>
         </a>
 
-        <!-- hub.lua -->
-        <a href="https://github.com/NotAmnesia/hub.lua" class="project-card" target="_blank" rel="noopener">
-          <div class="project-icon">📜</div>
-          <div class="project-info">
-            <h3>hub.lua</h3>
-            <p>Core Lua scripts & utilities</p>
-            <span class="tag">Lua</span>
+        <!-- Coming -->
+        <div class="project muted">
+          <div class="project-meta">
+            <span class="num">06</span>
+            <span class="tag">Soon</span>
           </div>
-          <div class="arrow">→</div>
-        </a>
-
-        <!-- gamer-card-frontend -->
-        <a href="https://github.com/NotAmnesia/gamer-card-frontend" class="project-card" target="_blank" rel="noopener">
-          <div class="project-icon">🎮</div>
-          <div class="project-info">
-            <h3>Gamer Card</h3>
-            <p>Frontend for gamer profile cards</p>
-            <span class="tag">Frontend</span>
-          </div>
-          <div class="arrow">→</div>
-        </a>
-
-        <!-- Portfolio -->
-        <a href="https://github.com/NotAmnesia/portfolio" class="project-card" target="_blank" rel="noopener">
-          <div class="project-icon">✨</div>
-          <div class="project-info">
-            <h3>Portfolio</h3>
-            <p>Earlier personal portfolio experiment</p>
-            <span class="tag">HTML</span>
-          </div>
-          <div class="arrow">→</div>
-        </a>
-
-        <!-- Coming Soon -->
-        <div class="project-card coming-soon">
-          <div class="project-icon">🔮</div>
-          <div class="project-info">
-            <h3>Upcoming</h3>
-            <p>Roblox project + more tools cooking</p>
-            <span class="tag muted">Soon</span>
-          </div>
+          <h3>More cooking</h3>
+          <p>Roblox project and private tools still in progress.</p>
         </div>
       </div>
     </section>
 
-    <section class="cta">
-      <h2>Want to see more?</h2>
-      <p>Most of the interesting stuff is still private or in progress.</p>
-      <a href="https://github.com/NotAmnesia" class="btn primary" target="_blank" rel="noopener">Follow on GitHub</a>
+    <section class="footer-cta">
+      <p>Most interesting work stays private for now.</p>
+      <a href="https://github.com/NotAmnesia" class="btn" target="_blank" rel="noopener">Follow on GitHub</a>
     </section>
   </main>
 
   <footer>
-    <p>Built with love by <strong>x3</strong> • 2026</p>
-    <p class="small">notamnesia.github.io</p>
+    <span>x3 · 2026</span>
+    <span class="sep">·</span>
+    <span>notamnesia.github.io</span>
   </footer>
 
   <script src="script.js"></script>
